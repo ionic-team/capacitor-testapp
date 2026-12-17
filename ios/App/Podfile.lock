@@ -1,53 +1,53 @@
 PODS:
-  - Capacitor (9.0.0-alpha.8)
-  - CapacitorActionSheet (9.0.0-alpha.2):
+  - Capacitor (9.2.0)
+  - CapacitorActionSheet (9.0.2):
     - Capacitor
-  - CapacitorApp (9.0.0-alpha.2):
+  - CapacitorApp (9.0.2):
     - Capacitor
-  - CapacitorAppLauncher (9.0.0-alpha.2):
+  - CapacitorAppLauncher (9.0.2):
     - Capacitor
-  - CapacitorBrowser (9.0.0-alpha.2):
+  - CapacitorBrowser (9.0.2):
     - Capacitor
-  - CapacitorCamera (8.2.6-next.1):
+  - CapacitorCamera (9.0.1):
     - Capacitor
     - IONCameraLib (~> 2.0.0)
-  - CapacitorClipboard (9.0.0-alpha.2):
+  - CapacitorClipboard (9.0.2):
     - Capacitor
-  - CapacitorDevice (9.0.0-alpha.2):
+  - CapacitorDevice (9.0.2):
     - Capacitor
-  - CapacitorDialog (9.0.0-alpha.2):
+  - CapacitorDialog (9.0.2):
     - Capacitor
-  - CapacitorFilesystem (8.2.0-next.5):
+  - CapacitorFilesystem (9.0.0):
     - Capacitor
-    - IONFilesystemLib (~> 2.0.0)
-  - CapacitorGeolocation (9.0.0-next.3):
+    - IONFilesystemLib (= 2.0.1)
+  - CapacitorGeolocation (9.0.0):
     - Capacitor
     - IONGeolocationLib (= 3.0.0)
-  - CapacitorHaptics (9.0.0-next.1):
+  - CapacitorHaptics (9.0.0):
     - Capacitor
-  - CapacitorKeyboard (9.0.0-next.1):
+  - CapacitorKeyboard (9.0.0):
     - Capacitor
-  - CapacitorLocalNotifications (9.0.0-alpha.2):
+  - CapacitorLocalNotifications (9.0.0):
     - Capacitor
-  - CapacitorNetwork (9.0.0-alpha.2):
+  - CapacitorNetwork (9.0.2):
     - Capacitor
-  - CapacitorPreferences (9.0.0-alpha.2):
+  - CapacitorPreferences (9.0.2):
     - Capacitor
-  - CapacitorPushNotifications (9.0.0-alpha.2):
+  - CapacitorPushNotifications (9.0.2):
     - Capacitor
-  - CapacitorScreenOrientation (9.0.0-alpha.2):
+  - CapacitorScreenOrientation (9.0.2):
     - Capacitor
-  - CapacitorScreenReader (9.0.0-alpha.2):
+  - CapacitorScreenReader (9.0.2):
     - Capacitor
-  - CapacitorShare (9.0.0-alpha.2):
+  - CapacitorShare (9.0.2):
     - Capacitor
-  - CapacitorSplashScreen (9.0.0-alpha.2):
+  - CapacitorSplashScreen (9.0.2):
     - Capacitor
-  - CapacitorStatusBar (9.0.0-alpha.2):
+  - CapacitorStatusBar (9.0.2):
     - Capacitor
-  - CapacitorTextZoom (9.0.0-alpha.2):
+  - CapacitorTextZoom (9.0.2):
     - Capacitor
-  - CapacitorToast (9.0.0-alpha.2):
+  - CapacitorToast (9.0.2):
     - Capacitor
   - Firebase/CoreOnly (12.19.0):
     - FirebaseCore (~> 12.19.0)
@@ -204,30 +204,30 @@ EXTERNAL SOURCES:
     :path: "../../node_modules/@capacitor/toast"
 
 SPEC CHECKSUMS:
-  Capacitor: 6055803e09f7572c213eb845e62563d70ecfbe8e
-  CapacitorActionSheet: 4f680d57c6a1abc0538344c38f4c93060c208cd8
-  CapacitorApp: 1d870da64e84d2e7bba00c28a12ccf0208a17ee3
-  CapacitorAppLauncher: d7628875f58e79e85e64889dc87c42ccd8c1f87e
-  CapacitorBrowser: abf32618412fd687508e084dfe1dce3538daf44a
-  CapacitorCamera: 7b9352f57ef44416882b8b6701fd326260325188
-  CapacitorClipboard: 9b205a52986d7b7b4e56259614731ba0ed26e605
-  CapacitorDevice: 8fdef537e25cb1e1c73398bb17153faede53e381
-  CapacitorDialog: 1aa07d886aa7b09f026e36fc275d9cf1ae8015da
-  CapacitorFilesystem: e97ca172ca847c39347a32f667e7ffab5f860dc7
-  CapacitorGeolocation: 3d2f4a4787d1cd1ebef680907ad55ebe047d6134
-  CapacitorHaptics: cf461bf71051a548bb99107554563ab05c4f3a06
-  CapacitorKeyboard: 222ced64b88632400503c87e0b188952f3ce8265
-  CapacitorLocalNotifications: 5b42ddf01f39df88059f9c762fe5f0f21da31cd6
-  CapacitorNetwork: 89b3c55ee908298cff4f792556a82191c402edde
-  CapacitorPreferences: 38a026631b7112488b9425386fc94b78fb41b1d4
-  CapacitorPushNotifications: 269c5f2af3e494d5f32a60da0fb5fd3b253ca885
-  CapacitorScreenOrientation: f14b80b286eabdcdb03e0eddc712f9f47c2495ee
-  CapacitorScreenReader: b6d37dd8c12054ebb415e46c6234ae36e13da2b8
-  CapacitorShare: 021a769c35fb3da3fad08a2c3f95c3c3f2ccf070
-  CapacitorSplashScreen: d7ff270db07a5070e44f28abcd8f0bddb2edc846
-  CapacitorStatusBar: 838088db4185b93e8168e69e3b1dcf1f093a305f
-  CapacitorTextZoom: 4dc32ee321434a59260a99d321ec1829ff116b4a
-  CapacitorToast: 1f9331aaed9f48790e63c7911d6a051610e0b151
+  Capacitor: 6affe93abfb3564dcf46873da037b79c8c9aa841
+  CapacitorActionSheet: 31149e7562eab11a2d40c71f6edb10f8b8b1dfa1
+  CapacitorApp: 7a7b06d9bb54e629b82bc00257dc4ff129c6763e
+  CapacitorAppLauncher: b4a02d4132a691d41c22b61a096f513ef167d6a0
+  CapacitorBrowser: 1349ea902f98fc1ed9caef8da1504d33f2474eb0
+  CapacitorCamera: e2d3f525d811db13fc4615c3761067d4526c106e
+  CapacitorClipboard: 24c812e49695324305fa049bf0c8a43b02bdebae
+  CapacitorDevice: fe3816deb5bb46369d244d49f049bc990e2b248c
+  CapacitorDialog: 5c326a59aa4b8fa53388683c56e3095f70eba451
+  CapacitorFilesystem: a8855b604ae1228e6a2239a7e362e9327d58e51f
+  CapacitorGeolocation: 2c0628e6022815d0aad316a6f3176b436efea3d6
+  CapacitorHaptics: 180b7d3726681c916015a89d56ea460f03d4d6d5
+  CapacitorKeyboard: e83f70475eba1ad40d04ea1bc91789a844058d76
+  CapacitorLocalNotifications: b63ffd9b9a9bd7dd253efbaece6865848ae370c5
+  CapacitorNetwork: b66377d2511588a5d881dee83b1fafb5a946c483
+  CapacitorPreferences: f24628d14d2b79cb5fedd83a6e62374a50cb8954
+  CapacitorPushNotifications: 6e5be9a00ba7bf3b2492513e94f01103d76e4177
+  CapacitorScreenOrientation: 30f18c9cbd11512237692b635c5b6414707400ac
+  CapacitorScreenReader: e47385354d63c0c17c15668e0d542f13e49a3b15
+  CapacitorShare: acfea262a5272b101b13a8ab1d69582a1d9237bb
+  CapacitorSplashScreen: 06c674d3b438fae76790ad6fcf10b3bb673fbde3
+  CapacitorStatusBar: d5438de431bd3b98883d4a465f28c44b801c83f4
+  CapacitorTextZoom: bfd98cfad3fe2f0aca62310cb61b8666af7e5f6e
+  CapacitorToast: 95dd9fd3fd6705d4f4b9bdb96a7d9a271403e45c
   Firebase: 7ca191e43724142f79fae653547b3382c45413cc
   FirebaseCore: c990214798d7c568ad436a15ba7da25c7a278c9a
   FirebaseCoreInternal: 656b1c2fd5a1c5976183dc54b73deda78fb26ee3
@@ -243,4 +243,4 @@ SPEC CHECKSUMS:
 
 PODFILE CHECKSUM: 2dffa018f5d5c0f55c9334dd4e2a4563b5d0cd06
 
-COCOAPODS: 1.16.2
+COCOAPODS: 1.17.0
