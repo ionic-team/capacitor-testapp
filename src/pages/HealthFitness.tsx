@@ -178,9 +178,13 @@ const HealthFitnessPage: React.FC = () => {
       </IonCard>
       <IonCard>
         <IonCardHeader>
-          <IonCardTitle>Background jobs</IonCardTitle>
+          <IonCardTitle>Background jobs (iOS only)</IonCardTitle>
         </IonCardHeader>
         <IonCardContent>
+          <p>
+            Disabled on Android (disableBackgroundJobs in
+            android/healthfitness.config.json), so these calls will fail there.
+          </p>
           <IonButton
             expand="block"
             onClick={() => run('setBackgroundJob(STEPS > 100)', setStepsJob)}
