@@ -24,6 +24,17 @@ allprojects {
     }
 }
 
+// @capacitor/background-runner pulls in a local .aar (implementation files('src/main/libs/android-js-engine-release.aar')).
+// AGP 9 refuses to package a library AAR that has a direct local .aar dependency, which fails
+// root-level builds (e.g. `./gradlew assembleDebug` or Android Studio's Assemble). The app consumes the
+// plugin as a project dependency and never uses its standalone AAR, so skip bundling it.
+// Remove this once the plugin stops depending on a local .aar.
+project(':capacitor-background-runner').tasks.configureEach { task ->
+    if (task.name == 'bundleDebugAar' || task.name == 'bundleReleaseAar') {
+        task.enabled = false
+    }
+}
+
 task clean(type: Delete) {
     delete rootProject.buildDir
 }
