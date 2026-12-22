@@ -6,7 +6,7 @@
 import { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'com.capacitorjs.app.testapp',
+  appId: 'com.capacitorjs.app.testappRMET4556',
   appName: 'capacitor-testapp',
   webDir: 'dist',
   plugins: {

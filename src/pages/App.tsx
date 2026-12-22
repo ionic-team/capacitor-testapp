@@ -174,7 +174,7 @@ const AppPage: React.FC = () => {
         >
           {/* If the link above ever expires, this is the HTML to test opening an intent for this app.
         <h1>
-        <a href="intent://home#Intent;scheme=com.capacitorjs.app.testapp;package=com.capacitorjs.app.testapp;action=android.intent.action.VIEW;end;">
+        <a href="intent://home#Intent;scheme=com.capacitorjs.app.testappRMET4556;package=com.capacitorjs.app.testappRMET4556;action=android.intent.action.VIEW;end;">
           Test: Open APP
         </a>
         </h1> */}

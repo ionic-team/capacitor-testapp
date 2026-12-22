@@ -11,7 +11,7 @@ android {
     namespace = "com.capacitorjs.app.testapp"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.capacitorjs.app.testapp"
+        applicationId "com.capacitorjs.app.testappRMET4556"
         minSdkVersion rootProject.ext.minSdkVersion
         versionCode 1
         versionName "1.0"
