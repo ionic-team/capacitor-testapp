@@ -7,6 +7,22 @@ def junitVersion = rootProject.ext.junitVersion
 def androidxJunitVersion = rootProject.ext.androidxJunitVersion
 def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 
+// Google Maps API key for @capacitor/google-maps, injected into AndroidManifest.xml as ${googleMapsApiKey}.
+// Kept out of source control: set GOOGLE_MAPS_API_KEY in android/local.properties (gitignored),
+// or as a Gradle property (-PGOOGLE_MAPS_API_KEY=...) or an environment variable (e.g. on CI).
+def googleMapsLocalProperties = new Properties()
+def googleMapsLocalPropertiesFile = rootProject.file('local.properties')
+if (googleMapsLocalPropertiesFile.exists()) {
+    googleMapsLocalPropertiesFile.withInputStream { googleMapsLocalProperties.load(it) }
+}
+def googleMapsApiKey = googleMapsLocalProperties.getProperty('GOOGLE_MAPS_API_KEY')
+        ?: project.findProperty('GOOGLE_MAPS_API_KEY')?.toString()
+        ?: System.getenv('GOOGLE_MAPS_API_KEY')
+if (!googleMapsApiKey) {
+    logger.warn('GOOGLE_MAPS_API_KEY is not set (android/local.properties); Google Maps will not load on Android.')
+    googleMapsApiKey = 'YOUR_GOOGLE_MAPS_API_KEY'
+}
+
 android {
     namespace = "com.capacitorjs.app.testapp"
     compileSdk = rootProject.ext.compileSdkVersion
@@ -16,6 +32,7 @@ android {
         versionCode 1
         versionName "1.0"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        manifestPlaceholders = [googleMapsApiKey: googleMapsApiKey]
     }
     buildTypes {
         release {

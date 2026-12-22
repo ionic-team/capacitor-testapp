@@ -19,8 +19,8 @@
 
         </activity>
 
-        <!-- @capacitor/google-maps: replace with a real Maps SDK for Android key -->
-        <meta-data android:name="com.google.android.geo.API_KEY" android:value="YOUR_GOOGLE_MAPS_API_KEY"/>
+        <!-- @capacitor/google-maps: Maps SDK for Android key, injected from GOOGLE_MAPS_API_KEY in android/local.properties (see app/build.gradle) -->
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="${googleMapsApiKey}"/>
 
         <!-- @capacitor/health-fitness: background jobs are disabled (disableBackgroundJobs in healthfitness.config.json), so drop the health foreground services -->
         <service android:name="com.outsystems.plugins.healthfitness.background.services.BackgroundListenerService" tools:node="remove"/>

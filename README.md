@@ -54,7 +54,7 @@ The app contains a test page for every plugin in the OutSystems open source plug
 
 Things to fill in before a store submission:
 
-- **Google Maps**: replace `YOUR_GOOGLE_MAPS_API_KEY` in `android/app/src/main/AndroidManifest.xml`, and set `VITE_GOOGLE_MAPS_API_KEY` in `.env.local` (used by the iOS and web maps).
+- **Google Maps**: set `GOOGLE_MAPS_API_KEY` in `android/local.properties` (Android; gitignored, injected into the manifest by `android/app/build.gradle`) and `VITE_GOOGLE_MAPS_API_KEY` in `.env.local` (iOS and web; also needed for the Android page to create the map). Neither file is committed.
 - **Health & Fitness (Android)**: set a real `privacyPolicyUrl` in `android/healthfitness.config.json`. `npx cap sync` regenerates the Health Connect permissions in `AndroidManifest.xml` from that file.
 - **Health & Fitness (iOS)**: the HealthKit capability must be enabled for the App ID / provisioning profile (the entitlements are already in `App.entitlements`).
 - **Background Runner**: the runner code is `public/runners/background.js`; its config is in `capacitor.config.ts` (the `label` must match `BGTaskSchedulerPermittedIdentifiers` in `Info.plist`).
