@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">capacitor-testapp</string>
-    <string name="title_activity_main">capacitor-testapp</string>
+    <string name="app_name">Capacitor OSS with Plugins</string>
+    <string name="title_activity_main">Capacitor OSS with Plugins</string>
     <string name="package_name">com.capacitorjs.app.testappRMET4556</string>
     <string name="custom_url_scheme">com.capacitorjs.app.testappRMET4556</string>
-    <string name="background_notification_title">Health &amp; Fitness</string>    <string name="background_notification_description">Monitoring your health and fitness data in the background.</string>    <string name="privacy_policy_url">https://example.com/privacy-policy</string>
+    <string name="background_notification_title">Health &amp; Fitness</string>    <string name="background_notification_description">Monitoring your health and fitness data in the background.</string>    <string name="privacy_policy_url">https://ionic.io/privacy</string>
 </resources>
