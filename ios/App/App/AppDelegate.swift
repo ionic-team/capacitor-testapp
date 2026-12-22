@@ -1,5 +1,6 @@
 import UIKit
 import Capacitor
+import CapacitorBackgroundRunner
 import Firebase
 
 class AppDelegate: NSObject, UIApplicationDelegate {
@@ -8,6 +9,8 @@ class AppDelegate: NSObject, UIApplicationDelegate {
   func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
     // Override point for customization after application launch.
     FirebaseApp.configure()
+    BackgroundRunnerPlugin.registerBackgroundTask()
+    BackgroundRunnerPlugin.handleApplicationDidFinishLaunching(launchOptions: launchOptions)
     return true
   }
 

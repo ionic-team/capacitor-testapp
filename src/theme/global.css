@@ -1,3 +1,12 @@
 ion-content > p {
   margin: 1em;
 }
+
+/* @capacitor/google-maps renders the native map behind the web view, so everything above it must be transparent. */
+body.google-map-active,
+body.google-map-active ion-app,
+body.google-map-active ion-router-outlet .ion-page,
+body.google-map-active ion-router-outlet ion-content.google-map-content {
+  --background: transparent;
+  background: transparent;
+}

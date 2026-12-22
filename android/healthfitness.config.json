@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "STEPS": "ReadWrite",
+    "WEIGHT": "ReadWrite",
+    "HEART_RATE": "Read",
+    "SLEEP": "Read",
+    "DISTANCE": "Read",
+    "CALORIES_BURNED": "Read"
+  },
+  "disableBackgroundJobs": true,
+  "disableReadHealthDataHistory": true,
+  "privacyPolicyUrl": "https://ionic.io/privacy",
+  "backgroundNotificationTitle": "Health & Fitness",
+  "backgroundNotificationDescription": "Monitoring your health and fitness data in the background."
+}

@@ -1,3 +1,4 @@
+/// <reference types="@capacitor/background-runner" />
 /// <reference types="@capacitor/local-notifications" />
 /// <reference types="@capacitor/push-notifications" />
 /// <reference types="@capacitor/splash-screen" />
@@ -14,6 +15,15 @@ const config: CapacitorConfig = {
     },
     CapacitorHttp: {
       enabled: true,
+    },
+    BackgroundRunner: {
+      // Must match BGTaskSchedulerPermittedIdentifiers in ios/App/App/Info.plist
+      label: 'com.capacitorjs.app.testapp.background',
+      src: 'runners/background.js',
+      event: 'testBackgroundTask',
+      repeat: true,
+      interval: 15,
+      autoStart: true,
     },
     SplashScreen: {
       launchAutoHide: false,

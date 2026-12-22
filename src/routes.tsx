@@ -2,21 +2,32 @@ import React from 'react';
 
 import ActionSheetPage from './pages/ActionSheet';
 import AppPage from './pages/App';
+import BackgroundRunnerPage from './pages/BackgroundRunner';
+import BarcodeScannerPage from './pages/BarcodeScanner';
 import Browser from './pages/Browser';
+import CalendarPage from './pages/Calendar';
 import CameraPage from './pages/Camera';
 import ClipboardPage from './pages/Clipboard';
+import ContactsPage from './pages/Contacts';
 import Console from './pages/Console';
 import CookiesPage from './pages/Cookies';
 import DevicePage from './pages/Device';
 import DialogPage from './pages/Dialog';
+import FileTransferPage from './pages/FileTransfer';
+import FileViewerPage from './pages/FileViewer';
 import FilesystemPage from './pages/Filesystem';
 import GeolocationPage from './pages/Geolocation';
+import GoogleMapsPage from './pages/GoogleMaps';
 import HapticsPage from './pages/Haptics';
+import HealthFitnessPage from './pages/HealthFitness';
 import HttpPage from './pages/Http';
+import InAppBrowserPage from './pages/InAppBrowser';
 import KeyboardPage from './pages/Keyboard';
+import LocalLLMPage from './pages/LocalLLM';
 import LocalNotificationsPage from './pages/LocalNotifications';
 import MotionPage from './pages/Motion';
 import NetworkPage from './pages/Network';
+import PrivacyScreenPage from './pages/PrivacyScreen';
 import PushNotifications from './pages/PushNotifications';
 import ScreenReader from './pages/ScreenReader';
 import ScreenOrientation from './pages/ScreenOrientation';
@@ -57,6 +68,26 @@ const routes: Page[] = [
     component: AppPage,
   },
   {
+    title: 'Background Runner',
+    url: '/background-runner',
+    icon: (
+      <span role="img" aria-label="stopwatch">
+        ⏱️
+      </span>
+    ),
+    component: BackgroundRunnerPage,
+  },
+  {
+    title: 'Barcode Scanner',
+    url: '/barcode-scanner',
+    icon: (
+      <span role="img" aria-label="magnifying glass">
+        🔍
+      </span>
+    ),
+    component: BarcodeScannerPage,
+  },
+  {
     title: 'Browser',
     url: '/browser',
     icon: (
@@ -65,6 +96,16 @@ const routes: Page[] = [
       </span>
     ),
     component: Browser,
+  },
+  {
+    title: 'Calendar',
+    url: '/calendar',
+    icon: (
+      <span role="img" aria-label="calendar">
+        📅
+      </span>
+    ),
+    component: CalendarPage,
   },
   {
     title: 'Camera',
@@ -85,6 +126,16 @@ const routes: Page[] = [
       </span>
     ),
     component: ClipboardPage,
+  },
+  {
+    title: 'Contacts',
+    url: '/contacts',
+    icon: (
+      <span role="img" aria-label="card index">
+        📇
+      </span>
+    ),
+    component: ContactsPage,
   },
   {
     title: 'Cookies',
@@ -127,6 +178,26 @@ const routes: Page[] = [
     component: DialogPage,
   },
   {
+    title: 'File Transfer',
+    url: '/file-transfer',
+    icon: (
+      <span role="img" aria-label="package">
+        📦
+      </span>
+    ),
+    component: FileTransferPage,
+  },
+  {
+    title: 'File Viewer',
+    url: '/file-viewer',
+    icon: (
+      <span role="img" aria-label="page facing up">
+        📄
+      </span>
+    ),
+    component: FileViewerPage,
+  },
+  {
     title: 'Filesystem',
     url: '/filesystem',
     icon: (
@@ -147,6 +218,16 @@ const routes: Page[] = [
     component: GeolocationPage,
   },
   {
+    title: 'Google Maps',
+    url: '/google-maps',
+    icon: (
+      <span role="img" aria-label="world map">
+        🗺️
+      </span>
+    ),
+    component: GoogleMapsPage,
+  },
+  {
     title: 'Haptics',
     url: '/haptics',
     icon: (
@@ -155,6 +236,16 @@ const routes: Page[] = [
       </span>
     ),
     component: HapticsPage,
+  },
+  {
+    title: 'Health & Fitness',
+    url: '/health-fitness',
+    icon: (
+      <span role="img" aria-label="red heart">
+        ❤️
+      </span>
+    ),
+    component: HealthFitnessPage,
   },
   {
     title: 'HTTP',
@@ -167,6 +258,16 @@ const routes: Page[] = [
     component: HttpPage,
   },
   {
+    title: 'InAppBrowser',
+    url: '/inappbrowser',
+    icon: (
+      <span role="img" aria-label="compass">
+        🧭
+      </span>
+    ),
+    component: InAppBrowserPage,
+  },
+  {
     title: 'Keyboard',
     url: '/keyboard',
     icon: (
@@ -175,6 +276,16 @@ const routes: Page[] = [
       </span>
     ),
     component: KeyboardPage,
+  },
+  {
+    title: 'Local LLM',
+    url: '/local-llm',
+    icon: (
+      <span role="img" aria-label="brain">
+        🧠
+      </span>
+    ),
+    component: LocalLLMPage,
   },
   {
     title: 'Local Notifications',
@@ -205,6 +316,16 @@ const routes: Page[] = [
       </span>
     ),
     component: NetworkPage,
+  },
+  {
+    title: 'Privacy Screen',
+    url: '/privacy-screen',
+    icon: (
+      <span role="img" aria-label="see-no-evil monkey">
+        🙈
+      </span>
+    ),
+    component: PrivacyScreenPage,
   },
   {
     title: 'Push Notifications',

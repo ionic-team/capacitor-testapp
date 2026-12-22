@@ -6,12 +6,21 @@ PODS:
     - Capacitor
   - CapacitorAppLauncher (9.0.2):
     - Capacitor
+  - CapacitorBackgroundRunner (4.1.0):
+    - Capacitor
+  - CapacitorBarcodeScanner (4.0.1):
+    - Capacitor
+    - OSBarcodeLib (= 3.0.1)
   - CapacitorBrowser (9.0.2):
+    - Capacitor
+  - CapacitorCalendar (2.0.0):
     - Capacitor
   - CapacitorCamera (9.0.1):
     - Capacitor
     - IONCameraLib (~> 2.0.0)
   - CapacitorClipboard (9.0.2):
+    - Capacitor
+  - CapacitorContacts (2.0.1):
     - Capacitor
   - CapacitorDevice (9.0.2):
     - Capacitor
@@ -20,18 +29,38 @@ PODS:
   - CapacitorFilesystem (9.0.0):
     - Capacitor
     - IONFilesystemLib (= 2.0.1)
+  - CapacitorFileTransfer (3.0.1):
+    - Capacitor
+    - IONFileTransferLib (~> 2.0.0)
+  - CapacitorFileViewer (3.0.0):
+    - Capacitor
+    - IONFileViewerLib (~> 2.0.0)
   - CapacitorGeolocation (9.0.0):
     - Capacitor
     - IONGeolocationLib (= 3.0.0)
+  - CapacitorGoogleMaps (9.0.1):
+    - Capacitor
+    - Google-Maps-iOS-Utils (= 6.1.0)
+    - GoogleMaps (~> 9.4)
   - CapacitorHaptics (9.0.0):
     - Capacitor
+  - CapacitorHealthFitness (2.0.0):
+    - Capacitor
+    - IONHealthFitnessLib (~> 2.0.0)
+  - CapacitorInappbrowser (5.0.1):
+    - Capacitor
+    - OSInAppBrowserLib (~> 3.0.0)
   - CapacitorKeyboard (9.0.0):
+    - Capacitor
+  - CapacitorLocalLlm (2.0.0):
     - Capacitor
   - CapacitorLocalNotifications (9.0.0):
     - Capacitor
   - CapacitorNetwork (9.0.2):
     - Capacitor
   - CapacitorPreferences (9.0.2):
+    - Capacitor
+  - CapacitorPrivacyScreen (3.0.0):
     - Capacitor
   - CapacitorPushNotifications (9.0.2):
     - Capacitor
@@ -74,9 +103,14 @@ PODS:
     - GoogleUtilities/Reachability (~> 8.1)
     - GoogleUtilities/UserDefaults (~> 8.1)
     - nanopb (~> 3.30910.0)
+  - Google-Maps-iOS-Utils (6.1.0):
+    - GoogleMaps (~> 9.0)
   - GoogleDataTransport (10.1.1):
     - nanopb (~> 3.30910.0)
     - PromisesObjC (~> 2.4)
+  - GoogleMaps (9.4.0):
+    - GoogleMaps/Maps (= 9.4.0)
+  - GoogleMaps/Maps (9.4.0)
   - GoogleUtilities/AppDelegateSwizzler (8.1.4):
     - GoogleUtilities/Environment
     - GoogleUtilities/Logger
@@ -103,12 +137,17 @@ PODS:
     - GoogleUtilities/Privacy
   - IONCameraLib (2.0.0)
   - IONFilesystemLib (2.0.1)
+  - IONFileTransferLib (2.0.0)
+  - IONFileViewerLib (2.0.0)
   - IONGeolocationLib (3.0.0)
+  - IONHealthFitnessLib (2.0.0)
   - nanopb (3.30910.0):
     - nanopb/decode (= 3.30910.0)
     - nanopb/encode (= 3.30910.0)
   - nanopb/decode (3.30910.0)
   - nanopb/encode (3.30910.0)
+  - OSBarcodeLib (3.0.1)
+  - OSInAppBrowserLib (3.0.0)
   - PromisesObjC (2.4.1)
 
 DEPENDENCIES:
@@ -116,18 +155,29 @@ DEPENDENCIES:
   - "CapacitorActionSheet (from `../../node_modules/@capacitor/action-sheet`)"
   - "CapacitorApp (from `../../node_modules/@capacitor/app`)"
   - "CapacitorAppLauncher (from `../../node_modules/@capacitor/app-launcher`)"
+  - "CapacitorBackgroundRunner (from `../../node_modules/@capacitor/background-runner`)"
+  - "CapacitorBarcodeScanner (from `../../node_modules/@capacitor/barcode-scanner`)"
   - "CapacitorBrowser (from `../../node_modules/@capacitor/browser`)"
+  - "CapacitorCalendar (from `../../node_modules/@capacitor/calendar`)"
   - "CapacitorCamera (from `../../node_modules/@capacitor/camera`)"
   - "CapacitorClipboard (from `../../node_modules/@capacitor/clipboard`)"
+  - "CapacitorContacts (from `../../node_modules/@capacitor/contacts`)"
   - "CapacitorDevice (from `../../node_modules/@capacitor/device`)"
   - "CapacitorDialog (from `../../node_modules/@capacitor/dialog`)"
   - "CapacitorFilesystem (from `../../node_modules/@capacitor/filesystem`)"
+  - "CapacitorFileTransfer (from `../../node_modules/@capacitor/file-transfer`)"
+  - "CapacitorFileViewer (from `../../node_modules/@capacitor/file-viewer`)"
   - "CapacitorGeolocation (from `../../node_modules/@capacitor/geolocation`)"
+  - "CapacitorGoogleMaps (from `../../node_modules/@capacitor/google-maps`)"
   - "CapacitorHaptics (from `../../node_modules/@capacitor/haptics`)"
+  - "CapacitorHealthFitness (from `../../node_modules/@capacitor/health-fitness`)"
+  - "CapacitorInappbrowser (from `../../node_modules/@capacitor/inappbrowser`)"
   - "CapacitorKeyboard (from `../../node_modules/@capacitor/keyboard`)"
+  - "CapacitorLocalLlm (from `../../node_modules/@capacitor/local-llm`)"
   - "CapacitorLocalNotifications (from `../../node_modules/@capacitor/local-notifications`)"
   - "CapacitorNetwork (from `../../node_modules/@capacitor/network`)"
   - "CapacitorPreferences (from `../../node_modules/@capacitor/preferences`)"
+  - "CapacitorPrivacyScreen (from `../../node_modules/@capacitor/privacy-screen`)"
   - "CapacitorPushNotifications (from `../../node_modules/@capacitor/push-notifications`)"
   - "CapacitorScreenOrientation (from `../../node_modules/@capacitor/screen-orientation`)"
   - "CapacitorScreenReader (from `../../node_modules/@capacitor/screen-reader`)"
@@ -145,12 +195,19 @@ SPEC REPOS:
     - FirebaseCoreInternal
     - FirebaseInstallations
     - FirebaseMessaging
+    - Google-Maps-iOS-Utils
     - GoogleDataTransport
+    - GoogleMaps
     - GoogleUtilities
     - IONCameraLib
     - IONFilesystemLib
+    - IONFileTransferLib
+    - IONFileViewerLib
     - IONGeolocationLib
+    - IONHealthFitnessLib
     - nanopb
+    - OSBarcodeLib
+    - OSInAppBrowserLib
     - PromisesObjC
 
 EXTERNAL SOURCES:
@@ -162,30 +219,52 @@ EXTERNAL SOURCES:
     :path: "../../node_modules/@capacitor/app"
   CapacitorAppLauncher:
     :path: "../../node_modules/@capacitor/app-launcher"
+  CapacitorBackgroundRunner:
+    :path: "../../node_modules/@capacitor/background-runner"
+  CapacitorBarcodeScanner:
+    :path: "../../node_modules/@capacitor/barcode-scanner"
   CapacitorBrowser:
     :path: "../../node_modules/@capacitor/browser"
+  CapacitorCalendar:
+    :path: "../../node_modules/@capacitor/calendar"
   CapacitorCamera:
     :path: "../../node_modules/@capacitor/camera"
   CapacitorClipboard:
     :path: "../../node_modules/@capacitor/clipboard"
+  CapacitorContacts:
+    :path: "../../node_modules/@capacitor/contacts"
   CapacitorDevice:
     :path: "../../node_modules/@capacitor/device"
   CapacitorDialog:
     :path: "../../node_modules/@capacitor/dialog"
   CapacitorFilesystem:
     :path: "../../node_modules/@capacitor/filesystem"
+  CapacitorFileTransfer:
+    :path: "../../node_modules/@capacitor/file-transfer"
+  CapacitorFileViewer:
+    :path: "../../node_modules/@capacitor/file-viewer"
   CapacitorGeolocation:
     :path: "../../node_modules/@capacitor/geolocation"
+  CapacitorGoogleMaps:
+    :path: "../../node_modules/@capacitor/google-maps"
   CapacitorHaptics:
     :path: "../../node_modules/@capacitor/haptics"
+  CapacitorHealthFitness:
+    :path: "../../node_modules/@capacitor/health-fitness"
+  CapacitorInappbrowser:
+    :path: "../../node_modules/@capacitor/inappbrowser"
   CapacitorKeyboard:
     :path: "../../node_modules/@capacitor/keyboard"
+  CapacitorLocalLlm:
+    :path: "../../node_modules/@capacitor/local-llm"
   CapacitorLocalNotifications:
     :path: "../../node_modules/@capacitor/local-notifications"
   CapacitorNetwork:
     :path: "../../node_modules/@capacitor/network"
   CapacitorPreferences:
     :path: "../../node_modules/@capacitor/preferences"
+  CapacitorPrivacyScreen:
+    :path: "../../node_modules/@capacitor/privacy-screen"
   CapacitorPushNotifications:
     :path: "../../node_modules/@capacitor/push-notifications"
   CapacitorScreenOrientation:
@@ -208,18 +287,29 @@ SPEC CHECKSUMS:
   CapacitorActionSheet: 31149e7562eab11a2d40c71f6edb10f8b8b1dfa1
   CapacitorApp: 7a7b06d9bb54e629b82bc00257dc4ff129c6763e
   CapacitorAppLauncher: b4a02d4132a691d41c22b61a096f513ef167d6a0
+  CapacitorBackgroundRunner: f762ad602f85d79e498022de68b43df9f99e9128
+  CapacitorBarcodeScanner: 5f62b626f1d62299a621985c82c93a2302df7035
   CapacitorBrowser: 1349ea902f98fc1ed9caef8da1504d33f2474eb0
+  CapacitorCalendar: 86e5386b1d7e3ca93bd428328e3d375a7b7429cf
   CapacitorCamera: e2d3f525d811db13fc4615c3761067d4526c106e
   CapacitorClipboard: 24c812e49695324305fa049bf0c8a43b02bdebae
+  CapacitorContacts: ecb9f2d543022232c1f302118a33e14f2e07223c
   CapacitorDevice: fe3816deb5bb46369d244d49f049bc990e2b248c
   CapacitorDialog: 5c326a59aa4b8fa53388683c56e3095f70eba451
   CapacitorFilesystem: a8855b604ae1228e6a2239a7e362e9327d58e51f
+  CapacitorFileTransfer: 42625fe204daa918336701bb480fb4d5821650dc
+  CapacitorFileViewer: 8d119734af65ea1b95af180a46629b854678752c
   CapacitorGeolocation: 2c0628e6022815d0aad316a6f3176b436efea3d6
+  CapacitorGoogleMaps: 37915a0bc7bf2bc08ca3f1adaa2fe40c3ccd1984
   CapacitorHaptics: 180b7d3726681c916015a89d56ea460f03d4d6d5
+  CapacitorHealthFitness: a0befcd1568fdbc98f839c4f5cb2a9964ab3b46e
+  CapacitorInappbrowser: 581f7e50c3606f06cbacde03d6b0935118153fe3
   CapacitorKeyboard: e83f70475eba1ad40d04ea1bc91789a844058d76
+  CapacitorLocalLlm: 3ee1caf78f810f6c79491f26f254c2973ee0ff61
   CapacitorLocalNotifications: b63ffd9b9a9bd7dd253efbaece6865848ae370c5
   CapacitorNetwork: b66377d2511588a5d881dee83b1fafb5a946c483
   CapacitorPreferences: f24628d14d2b79cb5fedd83a6e62374a50cb8954
+  CapacitorPrivacyScreen: c60d9b6d1cf8c97a3c70ccf781f6f02fe054a624
   CapacitorPushNotifications: 6e5be9a00ba7bf3b2492513e94f01103d76e4177
   CapacitorScreenOrientation: 30f18c9cbd11512237692b635c5b6414707400ac
   CapacitorScreenReader: e47385354d63c0c17c15668e0d542f13e49a3b15
@@ -233,14 +323,21 @@ SPEC CHECKSUMS:
   FirebaseCoreInternal: 656b1c2fd5a1c5976183dc54b73deda78fb26ee3
   FirebaseInstallations: f70a49eed611f5602f373e40974b3b01556ac217
   FirebaseMessaging: c15f48126adbe8b4d3238a5e1fa24bab3ad3e472
+  Google-Maps-iOS-Utils: 0a484b05ed21d88c9f9ebbacb007956edd508a96
   GoogleDataTransport: a24e58982ab3ba2f64d79613e027fe7f57e88539
+  GoogleMaps: 0608099d4870cac8754bdba9b6953db543432438
   GoogleUtilities: db34c1c11c6f2eccb6fab2340cb8ceb1451299dc
   IONCameraLib: 729cae576e1a952602ce750a9790b6dc7d7e2e95
   IONFilesystemLib: 306469e4c563f61de82d7bca2bbfed9e64d1b2d2
+  IONFileTransferLib: b18e8448f765accf4e5dc5905f05ce845bf7bb87
+  IONFileViewerLib: 665aa5918754112a5c1bba18860aa78c830c961e
   IONGeolocationLib: a125d4f91ea353652026e5da6e5bee0414a57d37
+  IONHealthFitnessLib: f8ee707008fdba9285cd0c766773b9664ff6269e
   nanopb: fad817b59e0457d11a5dfbde799381cd727c1275
+  OSBarcodeLib: 49fdce5186b196d7782f264e28b080c8e81c95d6
+  OSInAppBrowserLib: 172e82a614f4b4402e367935ff71a5427ec4234e
   PromisesObjC: 752c3227f599e3467650e47ea36f433eeb10c273
 
-PODFILE CHECKSUM: 2dffa018f5d5c0f55c9334dd4e2a4563b5d0cd06
+PODFILE CHECKSUM: 0bc765302a25c61807b8a4397bcad64c14cd6c70
 
 COCOAPODS: 1.17.0

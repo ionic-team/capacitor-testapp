@@ -35,8 +35,29 @@
     <string>1</string>
     <key>LSRequiresIPhoneOS</key>
     <true/>
+    <key>BGTaskSchedulerPermittedIdentifiers</key>
+    <array>
+      <string>com.capacitorjs.app.testapp.background</string>
+      <string>com.outsystems.health.default</string>
+    </array>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>To search, create and remove calendar events</string>
+    <key>NSCalendarsUsageDescription</key>
+    <string>To search, create and remove calendar events</string>
+    <key>NSCalendarsWriteOnlyAccessUsageDescription</key>
+    <string>To create calendar events</string>
     <key>NSCameraUsageDescription</key>
     <string>To Take Photos and Video</string>
+    <key>NSContactsUsageDescription</key>
+    <string>To search, save and remove contacts</string>
+    <key>NSHealthShareUsageDescription</key>
+    <string>To read your health and fitness data</string>
+    <key>NSHealthUpdateUsageDescription</key>
+    <string>To write health and fitness data</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Allow Background Runner to use location in the background</string>
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>Allow Background Runner to use location in the background</string>
     <key>NSLocationWhenInUseUsageDescription</key>
     <string>Allow Geolocation?</string>
     <key>NSMicrophoneUsageDescription</key>
@@ -45,6 +66,11 @@
     <string>Store camera photos to camera</string>
     <key>NSPhotoLibraryUsageDescription</key>
     <string>To Pick Photos from Library</string>
+    <key>UIBackgroundModes</key>
+    <array>
+      <string>fetch</string>
+      <string>processing</string>
+    </array>
     <key>UILaunchStoryboardName</key>
     <string>LaunchScreen</string>
     <key>UIRequiredDeviceCapabilities</key>

@@ -47,3 +47,14 @@ Then, back in this repo, run the following to link the packages in both repos to
 npm install
 npm run toggle-local
 ```
+
+## Open source plugin coverage
+
+The app contains a test page for every plugin in the OutSystems open source plugin list (all `@capacitor/*` plugins from `capacitor-plugins` plus Background Runner, Barcode Scanner, Calendar, Camera, Contacts, File Transfer, File Viewer, Filesystem, Geolocation, Google Maps, Haptics, Health & Fitness, InAppBrowser, Keyboard, Local LLM, Local Notifications and Privacy Screen). The plugins that don't live in `capacitor-plugins` are installed from npm at their own versions, so `npm run update-all` / `toggle-local` don't touch them.
+
+Things to fill in before a store submission:
+
+- **Google Maps**: replace `YOUR_GOOGLE_MAPS_API_KEY` in `android/app/src/main/AndroidManifest.xml`, and set `VITE_GOOGLE_MAPS_API_KEY` in `.env.local` (used by the iOS and web maps).
+- **Health & Fitness (Android)**: set a real `privacyPolicyUrl` in `android/healthfitness.config.json`. `npx cap sync` regenerates the Health Connect permissions in `AndroidManifest.xml` from that file.
+- **Health & Fitness (iOS)**: the HealthKit capability must be enabled for the App ID / provisioning profile (the entitlements are already in `App.entitlements`).
+- **Background Runner**: the runner code is `public/runners/background.js`; its config is in `capacitor.config.ts` (the `label` must match `BGTaskSchedulerPermittedIdentifiers` in `Info.plist`).

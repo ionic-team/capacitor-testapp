@@ -9,6 +9,14 @@
 		"CapacitorHttp": {
 			"enabled": true
 		},
+		"BackgroundRunner": {
+			"label": "com.capacitorjs.app.testapp.background",
+			"src": "runners/background.js",
+			"event": "testBackgroundTask",
+			"repeat": true,
+			"interval": 15,
+			"autoStart": true
+		},
 		"SplashScreen": {
 			"launchAutoHide": false
 		},
